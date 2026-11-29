@@ -1,0 +1,11 @@
+Port 5270 | closed | xmp | 
+Port 5271 | closed | cuelink | 
+Port 5272 | closed | pk | 
+Port 5273 | closed |  | 
+Port 5274 | open | unknown | 
+Port 5275 | closed |  | 
+Port 5276 | closed |  | 
+Port 5277 | closed |  | 
+Port 5278 | closed |  | 
+Port 5279 | closed |  | 
+Port 5280 | closed | xmpp-bosh | 

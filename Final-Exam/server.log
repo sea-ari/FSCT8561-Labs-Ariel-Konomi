@@ -1,0 +1,568 @@
+2026-11-28 13:51:59,353 - INFO - Server started
+2026-11-28 13:52:09,355 - WARNING - Invalid command format
+2026-11-28 13:52:14,382 - WARNING - Invalid command format
+2026-11-28 13:52:14,393 - WARNING - Invalid command format
+2026-11-28 13:52:20,964 - INFO - Client connected
+2026-11-28 13:52:20,968 - INFO - Password verified
+2026-11-28 13:52:24,568 - INFO - MFA authentication succeeded
+2026-11-28 13:52:24,578 - INFO - Evidence saved successfully
+2026-11-28 13:52:24,580 - INFO - Client requested EXIT
+2026-11-28 13:52:24,581 - INFO - Client session closed
+2026-11-28 13:55:04,219 - WARNING - Invalid command format
+2026-11-28 13:55:09,252 - WARNING - Invalid command format
+2026-11-28 13:55:09,278 - WARNING - Invalid command format
+2026-11-28 13:55:19,746 - INFO - Client connected
+2026-11-28 13:55:19,747 - INFO - Password verified
+2026-11-28 13:55:23,885 - INFO - MFA authentication succeeded
+2026-11-28 13:55:23,887 - INFO - Evidence saved successfully
+2026-11-28 13:55:23,888 - INFO - Client requested EXIT
+2026-11-28 13:55:23,888 - INFO - Client session closed
+2026-11-28 13:55:41,227 - WARNING - Invalid command format
+2026-11-28 13:55:46,255 - WARNING - Invalid command format
+2026-11-28 13:55:46,267 - WARNING - Invalid command format
+2026-11-28 13:56:05,978 - INFO - Client connected
+2026-11-28 13:56:05,978 - WARNING - Authentication failed
+2026-11-28 13:56:05,979 - INFO - Client connected
+2026-11-28 13:56:05,979 - INFO - Client requested EXIT
+2026-11-28 13:56:05,980 - INFO - Client session closed
+2026-11-28 13:56:35,702 - WARNING - Invalid command format
+2026-11-28 13:56:40,735 - WARNING - Invalid command format
+2026-11-28 13:56:40,747 - WARNING - Invalid command format
+2026-11-28 13:56:48,745 - INFO - Client connected
+2026-11-28 13:56:48,748 - INFO - Password verified
+2026-11-28 13:56:51,407 - WARNING - OTP is incorrect
+2026-11-28 13:56:51,409 - INFO - Client requested EXIT
+2026-11-28 13:56:51,413 - INFO - Client session closed
+2026-11-28 13:57:04,906 - INFO - Server interrupted
+2026-11-28 13:57:04,908 - INFO - Server closed
+2026-11-28 13:59:29,560 - INFO - Server started
+2026-11-28 13:59:39,135 - WARNING - Invalid command format
+2026-11-28 13:59:44,169 - WARNING - Invalid command format
+2026-11-28 13:59:44,181 - WARNING - Invalid command format
+2026-11-28 13:59:52,564 - INFO - Client connected
+2026-11-28 13:59:52,568 - INFO - Password verified
+2026-11-28 14:00:20,109 - INFO - MFA authentication succeeded
+2026-11-28 14:00:20,119 - INFO - Evidence saved successfully
+2026-11-28 14:00:20,122 - INFO - Client requested EXIT
+2026-11-28 14:00:20,122 - INFO - Client session closed
+2026-11-28 14:00:20,124 - INFO - Server closed
+2026-11-28 14:00:30,157 - INFO - Server started
+2026-11-28 14:00:39,911 - WARNING - Invalid command format
+2026-11-28 14:00:44,918 - WARNING - Invalid command format
+2026-11-28 14:00:44,930 - WARNING - Invalid command format
+2026-11-28 14:00:52,816 - INFO - Client connected
+2026-11-28 14:00:52,821 - INFO - Password verified
+2026-11-28 14:03:23,001 - WARNING - OTP is incorrect
+2026-11-28 14:03:23,003 - INFO - Client requested EXIT
+2026-11-28 14:03:23,006 - INFO - Client session closed
+2026-11-28 14:03:23,009 - INFO - Server closed
+2026-11-28 14:05:50,514 - INFO - Server started
+2026-11-28 14:06:00,922 - WARNING - Invalid command format
+2026-11-28 14:06:05,930 - WARNING - Invalid command format
+2026-11-28 14:06:09,453 - WARNING - Invalid command format
+2026-11-28 14:06:09,458 - WARNING - Invalid command format
+2026-11-28 14:06:09,462 - WARNING - Invalid command format
+2026-11-28 14:06:10,473 - WARNING - Invalid command format
+2026-11-28 14:06:10,474 - ERROR - Socket error occurred
+2026-11-28 14:07:21,355 - INFO - Client connected
+2026-11-28 14:07:21,360 - INFO - Password verified
+2026-11-28 14:07:24,932 - INFO - MFA authentication succeeded
+2026-11-28 14:07:24,940 - INFO - Evidence saved successfully
+2026-11-28 14:07:24,942 - INFO - Client requested EXIT
+2026-11-28 14:07:24,943 - INFO - Client session closed
+2026-11-28 14:07:24,943 - INFO - Server closed
+2026-11-28 14:23:01,461 - INFO - Server started
+2026-11-28 14:23:11,208 - WARNING - Invalid command format
+2026-11-28 14:23:16,231 - WARNING - Invalid command format
+2026-11-28 14:23:16,244 - WARNING - Invalid command format
+2026-11-28 14:23:25,635 - INFO - Client connected
+2026-11-28 14:23:25,640 - INFO - Password verified
+2026-11-28 14:23:30,322 - WARNING - OTP has expired
+2026-11-28 14:23:30,324 - INFO - Client requested EXIT
+2026-11-28 14:23:30,328 - INFO - Client session closed
+2026-11-28 14:23:30,330 - INFO - Server closed
+2026-11-28 14:24:44,325 - INFO - Server started
+2026-11-28 14:24:53,421 - WARNING - Invalid command format
+2026-11-28 14:24:58,447 - WARNING - Invalid command format
+2026-11-28 14:24:58,461 - WARNING - Invalid command format
+2026-11-28 14:25:04,464 - INFO - Client connected
+2026-11-28 14:25:04,464 - INFO - Password verified
+2026-11-28 14:25:08,331 - INFO - MFA authentication succeeded
+2026-11-28 14:25:08,335 - INFO - Evidence saved successfully
+2026-11-28 14:25:08,335 - INFO - Client requested EXIT
+2026-11-28 14:25:08,336 - INFO - Client session closed
+2026-11-28 14:25:08,336 - INFO - Server closed
+2026-11-28 14:28:02,985 - INFO - Server started
+2026-11-28 14:28:11,802 - WARNING - Invalid command format
+2026-11-28 14:28:16,835 - WARNING - Invalid command format
+2026-11-28 14:28:16,847 - WARNING - Invalid command format
+2026-11-28 14:28:28,017 - INFO - Client connected
+2026-11-28 14:28:28,017 - INFO - Password verified
+2026-11-28 14:28:33,522 - WARNING - OTP has expired
+2026-11-28 14:28:33,523 - INFO - Client requested EXIT
+2026-11-28 14:28:33,523 - INFO - Client session closed
+2026-11-28 14:28:33,523 - INFO - Server closed
+2026-11-28 14:31:44,327 - INFO - Server started
+2026-11-28 14:31:54,317 - WARNING - Invalid command format
+2026-11-28 14:31:59,327 - WARNING - Invalid command format
+2026-11-28 14:31:59,337 - WARNING - Invalid command format
+2026-11-28 14:32:10,718 - INFO - Client connected
+2026-11-28 14:32:10,724 - INFO - Password verified
+2026-11-28 14:32:16,233 - INFO - MFA authentication succeeded
+2026-11-28 14:32:16,243 - INFO - Evidence saved successfully
+2026-11-28 14:32:16,245 - INFO - Client requested EXIT
+2026-11-28 14:32:16,245 - INFO - Client session closed
+2026-11-28 14:32:16,246 - INFO - Server closed
+2026-11-28 15:21:18,856 - INFO - Server started
+2026-11-28 15:21:29,102 - WARNING - Invalid command format
+2026-11-28 15:21:34,140 - WARNING - Invalid command format
+2026-11-28 15:21:34,171 - WARNING - Invalid command format
+2026-11-28 15:21:45,500 - INFO - Client connected
+2026-11-28 15:21:45,501 - INFO - Password verified
+2026-11-28 15:21:52,005 - INFO - MFA authentication succeeded
+2026-11-28 15:21:52,010 - INFO - Evidence saved successfully
+2026-11-28 15:21:52,012 - INFO - Client requested EXIT
+2026-11-28 15:21:52,012 - INFO - Client session closed
+2026-11-28 15:21:52,012 - INFO - Server closed
+2026-11-28 15:29:41,557 - INFO - Server started
+2026-11-28 15:29:51,299 - WARNING - Invalid command format
+2026-11-28 15:29:56,322 - WARNING - Invalid command format
+2026-11-28 15:29:56,335 - WARNING - Invalid command format
+2026-11-28 15:30:06,501 - INFO - Client connected
+2026-11-28 15:30:06,504 - INFO - Password verified
+2026-11-28 15:30:13,899 - INFO - MFA authentication succeeded
+2026-11-28 15:30:13,907 - INFO - Evidence saved successfully
+2026-11-28 15:31:53,930 - INFO - Client requested EXIT
+2026-11-28 15:31:53,930 - INFO - Client session closed
+2026-11-28 15:31:53,933 - INFO - Server closed
+2026-11-28 15:35:12,162 - INFO - Server started
+2026-11-28 15:35:22,460 - WARNING - Invalid command format
+2026-11-28 15:35:27,508 - WARNING - Invalid command format
+2026-11-28 15:35:27,523 - WARNING - Invalid command format
+2026-11-28 15:35:58,066 - INFO - Client connected
+2026-11-28 15:36:01,068 - INFO - Password verified
+2026-11-28 15:36:07,684 - INFO - MFA authentication succeeded
+2026-11-28 15:36:07,690 - INFO - Evidence saved successfully
+2026-11-28 15:41:48,946 - INFO - Client requested EXIT
+2026-11-28 15:41:55,233 - INFO - Client session closed
+2026-11-28 15:41:55,235 - INFO - Server closed
+2026-11-28 15:42:01,044 - INFO - Server started
+2026-11-28 15:42:10,783 - WARNING - Invalid command format
+2026-11-28 15:42:15,791 - WARNING - Invalid command format
+2026-11-28 15:42:15,802 - WARNING - Invalid command format
+2026-11-28 15:42:31,336 - INFO - Client connected
+2026-11-28 15:42:31,336 - INFO - Password verified
+2026-11-28 15:42:40,088 - INFO - MFA authentication succeeded
+2026-11-28 15:42:40,094 - INFO - Evidence saved successfully
+2026-11-28 15:45:01,210 - INFO - Client requested EXIT
+2026-11-28 15:45:01,211 - INFO - Client session closed
+2026-11-28 15:45:01,211 - INFO - Server closed
+2026-11-28 15:45:15,429 - INFO - Server started
+2026-11-28 15:47:05,759 - WARNING - Invalid command format
+2026-11-28 15:47:10,786 - WARNING - Invalid command format
+2026-11-28 15:47:10,794 - WARNING - Invalid command format
+2026-11-28 15:47:25,604 - INFO - Client connected
+2026-11-28 15:47:25,605 - INFO - Password verified
+2026-11-28 15:47:35,029 - WARNING - OTP has expired
+2026-11-28 15:47:38,133 - INFO - Client requested EXIT
+2026-11-28 15:47:38,133 - INFO - Client session closed
+2026-11-28 15:47:38,136 - INFO - Server closed
+2026-11-28 15:48:22,295 - INFO - Server started
+2026-11-28 15:48:33,801 - WARNING - Invalid command format
+2026-11-28 15:48:38,821 - WARNING - Invalid command format
+2026-11-28 15:48:38,834 - WARNING - Invalid command format
+2026-11-28 15:48:50,698 - INFO - Client connected
+2026-11-28 15:48:50,699 - INFO - Password verified
+2026-11-28 15:48:57,950 - INFO - MFA authentication succeeded
+2026-11-28 15:48:57,956 - INFO - Evidence saved successfully
+2026-11-28 15:49:15,451 - INFO - Client requested EXIT
+2026-11-28 15:49:15,451 - INFO - Client session closed
+2026-11-28 15:49:15,452 - INFO - Server closed
+2026-11-28 15:49:20,773 - INFO - Server started
+2026-11-28 15:49:29,184 - WARNING - Invalid command format
+2026-11-28 15:49:34,211 - WARNING - Invalid command format
+2026-11-28 15:49:34,224 - WARNING - Invalid command format
+2026-11-28 15:49:52,588 - INFO - Client connected
+2026-11-28 15:49:52,592 - INFO - Password verified
+2026-11-28 15:50:03,609 - WARNING - OTP has expired
+2026-11-28 15:50:06,200 - INFO - Client requested EXIT
+2026-11-28 15:50:06,201 - INFO - Client session closed
+2026-11-28 15:50:06,205 - INFO - Server closed
+2026-11-28 15:50:36,545 - INFO - Server started
+2026-11-28 15:50:46,009 - WARNING - Invalid command format
+2026-11-28 15:50:51,039 - WARNING - Invalid command format
+2026-11-28 15:50:51,051 - WARNING - Invalid command format
+2026-11-28 15:51:00,303 - INFO - Client connected
+2026-11-28 15:51:00,308 - INFO - Password verified
+2026-11-28 15:51:08,879 - INFO - MFA authentication succeeded
+2026-11-28 15:51:08,887 - INFO - Evidence saved successfully
+2026-11-28 15:57:11,234 - INFO - Client requested EXIT
+2026-11-28 15:57:11,235 - INFO - Client session closed
+2026-11-28 15:57:11,236 - INFO - Server closed
+2026-11-28 15:57:15,395 - INFO - Server started
+2026-11-28 15:57:25,416 - WARNING - Invalid command format
+2026-11-28 15:57:30,422 - WARNING - Invalid command format
+2026-11-28 15:57:30,449 - WARNING - Invalid command format
+2026-11-28 15:57:42,529 - INFO - Client connected
+2026-11-28 15:57:42,530 - INFO - Password verified
+2026-11-28 15:57:47,513 - INFO - MFA authentication succeeded
+2026-11-28 15:57:47,522 - INFO - Evidence saved successfully
+2026-11-28 15:58:09,767 - INFO - Client requested EXIT
+2026-11-28 15:58:09,768 - INFO - Client session closed
+2026-11-28 15:58:09,768 - INFO - Client connected
+2026-11-28 15:58:09,768 - INFO - Password verified
+2026-11-28 15:58:09,769 - ERROR - Socket error occurred
+2026-11-28 15:58:09,769 - INFO - Client session closed
+2026-11-28 15:58:39,017 - INFO - Server interrupted
+2026-11-28 15:58:39,018 - INFO - Server closed
+2026-11-28 16:02:23,229 - INFO - Server started
+2026-11-28 16:02:37,759 - WARNING - Invalid command format
+2026-11-28 16:02:42,790 - WARNING - Invalid command format
+2026-11-28 16:02:42,798 - WARNING - Invalid command format
+2026-11-28 16:03:02,998 - INFO - Client connected
+2026-11-28 16:03:03,003 - INFO - Password verified
+2026-11-28 16:03:08,633 - INFO - MFA authentication succeeded
+2026-11-28 16:03:08,642 - INFO - Evidence saved successfully
+2026-11-28 16:03:10,418 - INFO - Client requested EXIT
+2026-11-28 16:03:10,418 - INFO - Client disconnected
+2026-11-28 16:03:14,854 - INFO - Client connected
+2026-11-28 16:03:14,859 - INFO - Password verified
+2026-11-28 16:03:14,860 - WARNING - OTP replay attempt rejected
+2026-11-28 16:03:14,860 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:03:14,861 - INFO - Client disconnected
+2026-11-28 16:03:14,869 - INFO - Client connected
+2026-11-28 16:03:14,869 - INFO - Password verified
+2026-11-28 16:03:14,870 - WARNING - OTP replay attempt rejected
+2026-11-28 16:03:14,870 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:03:14,871 - INFO - Client disconnected
+2026-11-28 16:03:18,916 - INFO - Server stopped via keyboard interrupt
+2026-11-28 16:03:18,918 - INFO - Server closed
+2026-11-28 16:05:39,099 - INFO - Server started
+2026-11-28 16:05:47,483 - WARNING - Invalid command format
+2026-11-28 16:05:52,495 - WARNING - Invalid command format
+2026-11-28 16:05:52,507 - WARNING - Invalid command format
+2026-11-28 16:06:04,216 - INFO - Client connected
+2026-11-28 16:06:04,217 - INFO - Password verified
+2026-11-28 16:06:10,310 - INFO - MFA authentication succeeded
+2026-11-28 16:06:10,315 - INFO - Evidence saved successfully
+2026-11-28 16:06:12,009 - INFO - Client requested EXIT
+2026-11-28 16:06:12,010 - INFO - Client disconnected
+2026-11-28 16:06:20,121 - INFO - Client connected
+2026-11-28 16:06:20,121 - INFO - Password verified
+2026-11-28 16:06:20,122 - WARNING - OTP replay attempt rejected
+2026-11-28 16:06:20,122 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:06:20,123 - INFO - Client disconnected
+2026-11-28 16:06:20,135 - INFO - Client connected
+2026-11-28 16:06:20,136 - INFO - Password verified
+2026-11-28 16:06:20,136 - WARNING - OTP replay attempt rejected
+2026-11-28 16:06:20,136 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:06:20,137 - INFO - Client disconnected
+2026-11-28 16:06:25,193 - INFO - Server stopped via keyboard interrupt
+2026-11-28 16:06:25,194 - INFO - Server closed
+2026-11-28 16:11:50,594 - INFO - Server started
+2026-11-28 16:12:04,396 - WARNING - Invalid command format
+2026-11-28 16:12:09,418 - WARNING - Invalid command format
+2026-11-28 16:12:09,433 - WARNING - Invalid command format
+2026-11-28 16:12:35,690 - INFO - Client connected
+2026-11-28 16:12:35,691 - WARNING - Authentication failed
+2026-11-28 16:12:42,005 - INFO - Client connected
+2026-11-28 16:12:42,005 - INFO - Client requested EXIT
+2026-11-28 16:12:42,006 - INFO - Client disconnected
+2026-11-28 16:12:52,723 - WARNING - Invalid command format
+2026-11-28 16:12:57,759 - WARNING - Invalid command format
+2026-11-28 16:12:57,770 - WARNING - Invalid command format
+2026-11-28 16:13:10,310 - INFO - Client connected
+2026-11-28 16:13:10,311 - WARNING - Authentication failed
+2026-11-28 16:13:14,109 - INFO - Client connected
+2026-11-28 16:13:14,110 - INFO - Client requested EXIT
+2026-11-28 16:13:14,112 - INFO - Client disconnected
+2026-11-28 16:13:26,093 - WARNING - Invalid command format
+2026-11-28 16:13:31,135 - WARNING - Invalid command format
+2026-11-28 16:13:31,149 - WARNING - Invalid command format
+2026-11-28 16:13:41,870 - INFO - Client connected
+2026-11-28 16:13:41,875 - INFO - Password verified
+2026-11-28 16:13:47,710 - INFO - MFA authentication succeeded
+2026-11-28 16:13:47,719 - INFO - Evidence saved successfully
+2026-11-28 16:19:16,193 - INFO - Server stopped via keyboard interrupt
+2026-11-28 16:19:16,194 - INFO - Server closed
+2026-11-28 16:19:24,557 - INFO - Server started
+2026-11-28 16:21:10,461 - WARNING - Invalid command format
+2026-11-28 16:21:15,485 - WARNING - Invalid command format
+2026-11-28 16:21:15,497 - WARNING - Invalid command format
+2026-11-28 16:21:24,853 - INFO - Client connected
+2026-11-28 16:21:24,853 - INFO - Password verified
+2026-11-28 16:22:00,131 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:22:00,132 - INFO - Client disconnected
+2026-11-28 16:22:00,132 - INFO - Client connected
+2026-11-28 16:22:00,132 - INFO - Password verified
+2026-11-28 16:22:00,132 - ERROR - Socket error occurred
+2026-11-28 16:22:00,133 - INFO - Client disconnected
+2026-11-28 16:22:10,111 - WARNING - Invalid command format
+2026-11-28 16:22:15,132 - WARNING - Invalid command format
+2026-11-28 16:22:15,147 - WARNING - Invalid command format
+2026-11-28 16:22:30,071 - INFO - Client connected
+2026-11-28 16:22:30,072 - INFO - Password verified
+2026-11-28 16:22:38,009 - WARNING - Client disconnected unexpectedly
+2026-11-28 16:22:38,010 - INFO - Client disconnected
+2026-11-28 16:22:40,611 - INFO - Client connected
+2026-11-28 16:22:40,612 - INFO - Password verified
+2026-11-28 16:22:40,612 - INFO - MFA authentication succeeded
+2026-11-28 16:22:40,613 - WARNING - Incomplete evidence transfer
+2026-11-28 16:22:40,613 - INFO - Client disconnected
+2026-11-28 16:59:38,552 - INFO - Server stopped via keyboard interrupt
+2026-11-28 16:59:38,552 - INFO - Server closed
+2026-11-28 16:59:51,981 - INFO - Server started
+2026-11-28 17:00:05,554 - WARNING - Invalid command format
+2026-11-28 17:00:10,567 - WARNING - Invalid command format
+2026-11-28 17:00:10,577 - WARNING - Invalid command format
+2026-11-28 17:00:16,871 - INFO - Client connected
+2026-11-28 17:00:16,872 - INFO - Password verified
+2026-11-28 17:00:20,076 - INFO - MFA authentication succeeded
+2026-11-28 17:00:27,954 - INFO - Evidence saved successfully
+2026-11-28 17:01:17,654 - INFO - Client requested EXIT
+2026-11-28 17:01:17,654 - INFO - Client disconnected
+2026-11-28 17:01:27,505 - WARNING - Invalid command format
+2026-11-28 17:01:32,521 - WARNING - Invalid command format
+2026-11-28 17:01:32,531 - WARNING - Invalid command format
+2026-11-28 17:15:50,525 - INFO - Client connected
+2026-11-28 17:16:01,528 - INFO - Password verified
+2026-11-28 17:16:07,556 - INFO - MFA authentication succeeded
+2026-11-28 17:16:31,864 - INFO - Evidence saved successfully
+2026-11-28 17:16:34,765 - INFO - Client requested EXIT
+2026-11-28 17:16:34,766 - INFO - Client disconnected
+2026-11-28 17:16:36,770 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:16:36,772 - INFO - Server closed
+2026-11-28 17:17:37,415 - INFO - Server started
+2026-11-28 17:18:23,191 - WARNING - Invalid command format
+2026-11-28 17:18:28,206 - WARNING - Invalid command format
+2026-11-28 17:18:28,216 - WARNING - Invalid command format
+2026-11-28 17:18:35,705 - INFO - Client connected
+2026-11-28 17:18:35,705 - WARNING - Authentication failed
+2026-11-28 17:18:37,289 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:18:37,290 - INFO - Client disconnected
+2026-11-28 17:24:14,501 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:24:14,501 - INFO - Server closed
+2026-11-28 17:24:21,378 - INFO - Server started
+2026-11-28 17:25:14,085 - INFO - Client connected
+2026-11-28 17:25:14,085 - INFO - Password verified
+2026-11-28 17:25:14,086 - WARNING - OTP is incorrect
+2026-11-28 17:25:14,086 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:25:14,086 - INFO - Client disconnected
+2026-11-28 17:25:14,103 - INFO - Client connected
+2026-11-28 17:25:14,103 - INFO - Password verified
+2026-11-28 17:25:14,104 - WARNING - OTP is incorrect
+2026-11-28 17:25:14,104 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:25:14,104 - INFO - Client disconnected
+2026-11-28 17:26:13,518 - INFO - Client connected
+2026-11-28 17:26:13,519 - INFO - Password verified
+2026-11-28 17:26:19,285 - INFO - MFA authentication succeeded
+2026-11-28 17:26:19,286 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:26:19,286 - INFO - Client disconnected
+2026-11-28 17:26:19,303 - INFO - Client connected
+2026-11-28 17:26:31,304 - INFO - Password verified
+2026-11-28 17:26:31,305 - WARNING - OTP has expired
+2026-11-28 17:26:31,305 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:26:31,306 - INFO - Client disconnected
+2026-11-28 17:26:43,402 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:26:43,402 - INFO - Server closed
+2026-11-28 17:26:57,374 - INFO - Server started
+2026-11-28 17:26:59,600 - INFO - Client connected
+2026-11-28 17:27:01,602 - INFO - Password verified
+2026-11-28 17:27:05,781 - INFO - MFA authentication succeeded
+2026-11-28 17:27:05,781 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:27:05,781 - INFO - Client disconnected
+2026-11-28 17:27:05,784 - INFO - Client connected
+2026-11-28 17:27:05,785 - INFO - Password verified
+2026-11-28 17:27:05,785 - WARNING - OTP replay attempt rejected
+2026-11-28 17:27:05,786 - WARNING - Client disconnected unexpectedly
+2026-11-28 17:27:05,786 - INFO - Client disconnected
+2026-11-28 17:28:52,469 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:28:52,469 - INFO - Server closed
+2026-11-28 17:28:58,197 - INFO - Server started
+2026-11-28 17:29:07,277 - WARNING - Invalid command format
+2026-11-28 17:29:12,310 - WARNING - Invalid command format
+2026-11-28 17:29:12,317 - WARNING - Invalid command format
+2026-11-28 17:29:20,369 - INFO - Client connected
+2026-11-28 17:29:20,369 - WARNING - Authentication failed
+2026-11-28 17:30:06,376 - INFO - Client connected
+2026-11-28 17:30:06,376 - INFO - Client requested EXIT
+2026-11-28 17:30:06,379 - INFO - Client disconnected
+2026-11-28 17:30:35,593 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:30:35,594 - INFO - Server closed
+2026-11-28 17:30:49,941 - INFO - Server started
+2026-11-28 17:30:58,329 - WARNING - Invalid command format
+2026-11-28 17:31:03,342 - WARNING - Invalid command format
+2026-11-28 17:31:03,354 - WARNING - Invalid command format
+2026-11-28 17:32:07,647 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:32:07,647 - INFO - Server closed
+2026-11-28 17:32:11,631 - INFO - Server started
+2026-11-28 17:32:21,179 - WARNING - Invalid command format
+2026-11-28 17:32:26,219 - WARNING - Invalid command format
+2026-11-28 17:32:26,233 - WARNING - Invalid command format
+2026-11-28 17:32:32,697 - INFO - Client connected
+2026-11-28 17:32:32,697 - INFO - Password verified
+2026-11-28 17:32:36,692 - INFO - MFA authentication succeeded
+2026-11-28 17:33:40,602 - INFO - Evidence saved successfully
+2026-11-28 17:36:51,720 - INFO - Client requested EXIT
+2026-11-28 17:36:51,721 - INFO - Client disconnected
+2026-11-28 17:36:54,745 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:36:54,746 - INFO - Server closed
+2026-11-28 17:36:56,830 - INFO - Server started
+2026-11-28 17:37:06,094 - WARNING - Invalid command format
+2026-11-28 17:37:11,118 - WARNING - Invalid command format
+2026-11-28 17:37:11,128 - WARNING - Invalid command format
+2026-11-28 17:37:21,318 - INFO - Client connected
+2026-11-28 17:37:31,320 - INFO - Password verified
+2026-11-28 17:37:35,617 - INFO - MFA authentication succeeded
+2026-11-28 17:37:51,887 - INFO - Evidence saved successfully
+2026-11-28 17:39:59,520 - INFO - Client requested EXIT
+2026-11-28 17:39:59,521 - INFO - Client disconnected
+2026-11-28 17:40:01,531 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:40:01,531 - INFO - Server closed
+2026-11-28 17:40:04,221 - INFO - Server started
+2026-11-28 17:40:13,974 - WARNING - Invalid command format
+2026-11-28 17:40:18,997 - WARNING - Invalid command format
+2026-11-28 17:40:19,008 - WARNING - Invalid command format
+2026-11-28 17:40:44,787 - INFO - Client connected
+2026-11-28 17:40:44,787 - WARNING - Authentication failed
+2026-11-28 17:41:42,549 - INFO - Client connected
+2026-11-28 17:41:42,549 - INFO - Client requested EXIT
+2026-11-28 17:41:42,549 - INFO - Client disconnected
+2026-11-28 17:41:46,585 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:41:46,585 - INFO - Server closed
+2026-11-28 17:41:48,499 - INFO - Server started
+2026-11-28 17:41:57,825 - WARNING - Invalid command format
+2026-11-28 17:42:02,842 - WARNING - Invalid command format
+2026-11-28 17:42:02,854 - WARNING - Invalid command format
+2026-11-28 17:42:07,856 - INFO - Client connected
+2026-11-28 17:42:07,856 - WARNING - Authentication failed
+2026-11-28 17:42:39,299 - INFO - Client connected
+2026-11-28 17:42:39,299 - INFO - Client requested EXIT
+2026-11-28 17:42:39,299 - INFO - Client disconnected
+2026-11-28 17:42:41,298 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:42:41,298 - INFO - Server closed
+2026-11-28 17:42:43,439 - INFO - Server started
+2026-11-28 17:42:51,993 - WARNING - Invalid command format
+2026-11-28 17:42:57,021 - WARNING - Invalid command format
+2026-11-28 17:42:57,033 - WARNING - Invalid command format
+2026-11-28 17:43:06,857 - INFO - Client connected
+2026-11-28 17:43:06,858 - INFO - Password verified
+2026-11-28 17:43:09,836 - WARNING - OTP is incorrect
+2026-11-28 17:43:32,795 - INFO - Client requested EXIT
+2026-11-28 17:43:32,796 - INFO - Client disconnected
+2026-11-28 17:43:35,802 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:43:35,802 - INFO - Server closed
+2026-11-28 17:43:38,830 - INFO - Server started
+2026-11-28 17:43:49,235 - WARNING - Invalid command format
+2026-11-28 17:43:54,269 - WARNING - Invalid command format
+2026-11-28 17:43:54,281 - WARNING - Invalid command format
+2026-11-28 17:44:00,926 - INFO - Client connected
+2026-11-28 17:44:00,927 - INFO - Password verified
+2026-11-28 17:44:07,240 - WARNING - OTP is incorrect
+2026-11-28 17:44:25,371 - INFO - Client requested EXIT
+2026-11-28 17:44:25,371 - INFO - Client disconnected
+2026-11-28 17:44:28,373 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:44:28,374 - INFO - Server closed
+2026-11-28 17:44:30,997 - INFO - Server started
+2026-11-28 17:44:39,876 - WARNING - Invalid command format
+2026-11-28 17:44:44,903 - WARNING - Invalid command format
+2026-11-28 17:44:44,916 - WARNING - Invalid command format
+2026-11-28 17:44:50,039 - INFO - Client connected
+2026-11-28 17:44:50,039 - WARNING - Authentication failed
+2026-11-28 17:44:52,325 - INFO - Client connected
+2026-11-28 17:44:52,325 - INFO - Client requested EXIT
+2026-11-28 17:44:52,326 - INFO - Client disconnected
+2026-11-28 17:44:55,360 - INFO - Server stopped via keyboard interrupt
+2026-11-28 17:44:55,361 - INFO - Server closed
+2026-11-28 17:44:57,603 - INFO - Server started
+2026-11-28 17:45:06,964 - WARNING - Invalid command format
+2026-11-28 17:45:11,999 - WARNING - Invalid command format
+2026-11-28 17:45:12,009 - WARNING - Invalid command format
+2026-11-28 17:45:40,432 - INFO - Client connected
+2026-11-28 17:45:40,433 - INFO - Password verified
+2026-11-28 18:12:57,764 - WARNING - OTP is incorrect
+2026-11-28 18:13:26,100 - INFO - Client requested EXIT
+2026-11-28 18:13:26,100 - INFO - Client disconnected
+2026-11-28 18:13:30,129 - INFO - Server stopped via keyboard interrupt
+2026-11-28 18:13:30,130 - INFO - Server closed
+2026-11-28 18:13:33,000 - INFO - Server started
+2026-11-28 18:13:41,793 - WARNING - Invalid command format
+2026-11-28 18:13:46,816 - WARNING - Invalid command format
+2026-11-28 18:13:46,826 - WARNING - Invalid command format
+2026-11-28 18:14:01,594 - INFO - Client connected
+2026-11-28 18:14:01,595 - INFO - Password verified
+2026-11-28 18:15:19,150 - WARNING - OTP has expired
+2026-11-28 18:16:53,251 - INFO - Client requested EXIT
+2026-11-28 18:16:53,251 - INFO - Client disconnected
+2026-11-28 18:17:11,597 - INFO - Client connected
+2026-11-28 18:17:11,597 - WARNING - Unauthorized evidence request
+2026-11-28 18:17:11,597 - INFO - Client connected
+2026-11-28 18:17:11,598 - INFO - Client requested EXIT
+2026-11-28 18:17:11,598 - INFO - Client disconnected
+2026-11-28 18:18:22,499 - INFO - Client connected
+2026-11-28 18:18:22,499 - WARNING - OTP rejected before password verification
+2026-11-28 18:18:22,500 - INFO - Client connected
+2026-11-28 18:18:22,500 - INFO - Client requested EXIT
+2026-11-28 18:18:22,500 - INFO - Client disconnected
+2026-11-28 18:18:29,545 - INFO - Server stopped via keyboard interrupt
+2026-11-28 18:18:29,546 - INFO - Server closed
+2026-11-28 18:18:30,946 - INFO - Server started
+2026-11-28 18:18:34,123 - INFO - Client connected
+2026-11-28 18:18:34,125 - WARNING - OTP rejected before password verification
+2026-11-28 18:18:34,127 - INFO - Client connected
+2026-11-28 18:18:34,127 - INFO - Client requested EXIT
+2026-11-28 18:18:34,128 - INFO - Client disconnected
+2026-11-28 18:27:38,054 - INFO - Server stopped via keyboard interrupt
+2026-11-28 18:27:38,055 - INFO - Server closed
+2026-11-28 18:27:39,487 - INFO - Server started
+2026-11-28 18:27:43,142 - INFO - Client connected
+2026-11-28 18:27:43,142 - INFO - Password verified
+2026-11-28 18:27:48,763 - INFO - MFA authentication succeeded
+2026-11-28 18:27:48,763 - WARNING - Incomplete evidence transfer
+2026-11-28 18:27:48,763 - INFO - Client disconnected
+2026-11-28 18:36:02,285 - INFO - Server stopped via keyboard interrupt
+2026-11-28 18:36:02,286 - INFO - Server closed
+2026-11-28 18:36:04,031 - INFO - Server started
+2026-11-28 18:36:17,544 - WARNING - Invalid command format
+2026-11-28 18:36:22,574 - WARNING - Invalid command format
+2026-11-28 18:36:22,584 - WARNING - Invalid command format
+2026-11-28 18:36:30,136 - INFO - Client connected
+2026-11-28 18:36:30,137 - INFO - Password verified
+2026-11-28 18:36:34,120 - INFO - MFA authentication succeeded
+2026-11-28 18:36:36,610 - WARNING - Payload integrity check failed
+2026-11-28 18:38:11,831 - INFO - Client requested EXIT
+2026-11-28 18:38:11,832 - INFO - Client disconnected
+2026-11-28 18:38:18,949 - WARNING - Invalid command format
+2026-11-28 18:38:18,949 - INFO - Client requested EXIT
+2026-11-28 18:38:31,023 - INFO - Server stopped via keyboard interrupt
+2026-11-28 18:38:31,024 - INFO - Server closed
+2026-11-28 18:38:32,719 - INFO - Server started
+2026-11-28 18:38:37,641 - WARNING - Invalid command format
+2026-11-28 18:38:37,642 - INFO - Client requested EXIT
+2026-11-28 20:49:44,626 - WARNING - Invalid command format
+2026-11-28 20:49:49,632 - WARNING - Invalid command format
+2026-11-28 20:49:49,644 - WARNING - Invalid command format
+2026-11-28 20:49:58,625 - INFO - Client connected
+2026-11-28 20:50:01,627 - INFO - Password verified
+2026-11-28 20:50:05,696 - INFO - MFA authentication succeeded
+2026-11-28 20:50:11,478 - INFO - Evidence saved successfully
+2026-11-29 14:48:57,847 - INFO - Server started
+2026-11-29 14:49:15,649 - WARNING - Invalid command format
+2026-11-29 14:49:20,676 - WARNING - Invalid command format
+2026-11-29 14:49:20,744 - WARNING - Invalid command format
+2026-11-29 14:49:27,314 - INFO - Client connected
+2026-11-29 14:49:27,314 - WARNING - Authentication failed
+2026-11-29 14:49:29,577 - INFO - Client connected
+2026-11-29 14:49:29,578 - INFO - Client requested EXIT
+2026-11-29 14:49:29,578 - INFO - Client disconnected
+2026-11-29 14:49:38,369 - WARNING - Invalid command format
+2026-11-29 14:49:43,391 - WARNING - Invalid command format
+2026-11-29 14:49:43,427 - WARNING - Invalid command format
+2026-11-29 14:49:50,130 - INFO - Client connected
+2026-11-29 14:49:50,133 - INFO - Password verified
+2026-11-29 14:49:54,265 - INFO - MFA authentication succeeded
+2026-11-29 14:50:01,095 - INFO - Evidence saved successfully
+2026-11-29 14:50:03,490 - INFO - Client requested EXIT
+2026-11-29 14:50:03,496 - INFO - Client disconnected
+2026-11-29 14:50:05,512 - INFO - Server stopped via keyboard interrupt
+2026-11-29 14:50:05,513 - INFO - Server closed

@@ -1,0 +1,8 @@
+Pillow
+pyotp
+python-nmap
+hashlib
+logging
+stepic
+cryptography
+getpass
